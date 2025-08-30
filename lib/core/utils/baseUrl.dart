@@ -1,0 +1,35 @@
+class AppUrls {
+  static const String baseUrl = "https://malak.acublock.in/api";
+  static const String loginEndpoint = "/login";
+  static const String registerEndpoint = "/user-register";
+  static const String userProfileEndpoint = "/profile";
+  static const String logoutEndpoint = "/user-logout";
+  static const String markconversationreadEndpoint = "/mark-conversation-read";
+  static const String messagegrouplistEndpoint = "/message/group-list";
+  static const String blockedusersEndpoint = "/blocked-users";
+  static const String messagepersonallistEndpoint = "/message/personal-list";
+  static const String getmessagesEndpoint = "/get-messages";
+  static const String getgroupslistEndpoint = "/get-groups-list";
+  static const String getfeedcommentsEndpoint = "/get-feed-comments";
+  static const String addcommentEndpoint = "/add-comment";
+  static const String getdailyaffirmationsEndpoint = "/get-daily-affirmations";
+  static const String togglelikeEndpoint = "/toggle-like";
+  static const String sendmessageEndpoint = "/send-message";
+  static const String createfeedEndpoint = "/create-feed";
+  static const String creategroupEndpoint = "/create-group";
+  static const String getcontactsEndpoint = "/get-contacts";
+  static const String updatenotifcationstatusEndpoint = "/update-notifcation-status";
+  static const String verifyotpEndpoint = "/verify-otp";
+  static const String isphoneexistsEndpoint = "/is-phone-exists";
+  static const String updatefcmtokenEndpoint = "/update-fcm-token";
+  static const String isemailexistsEndpoint = "/is-email-exists";
+  static const String updateProfileEndpoint = "/update-profile";
+  static const String sendOtpEndpoint = "/send-otp";
+  static const String blockuserEndpoint = "/block-user";
+  static const String unblockuserEndpoint = "/unblock-user";
+  static const String updateImportContacts = "/update-contact-import-status";
+  static const String importContacts = "/import-contacts";
+  static const String messageReactions = "/add-message-reaction";
+  static const String removemessageReaction = "/remove-message-reaction";
+  static const String imageBaseUrl = "https://malak.acublock.in/storage/app/public/";
+}

@@ -12,7 +12,7 @@ class PrimaryButton extends StatelessWidget {
   const PrimaryButton({
     super.key,
     required this.title,
-    this.isLoading = false,
+    this.isLoading = false, 
     required this.onClick,
     this.fixedSize,
     this.safeArea = true,
@@ -22,7 +22,7 @@ class PrimaryButton extends StatelessWidget {
   Widget build(BuildContext context) {
     return ElevatedButton(
       style: ElevatedButton.styleFrom(
-        backgroundColor: MalakColors.button,
+        backgroundColor: MalakColors.primary,
         foregroundColor: MalakColors.white,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
         fixedSize: fixedSize,
@@ -36,8 +36,14 @@ class PrimaryButton extends StatelessWidget {
         false => Center(
           child: Text(
             title,
-            textAlign: TextAlign.center,
-            //style: TextStyle(fontSize: 20.sp, fontWeight: FontWeight.w700),
+            //textAlign: TextAlign.center,
+            style: TextStyle(
+              fontSize: 20.sp,
+              fontWeight: FontWeight.bold,
+              color: Colors.white,
+              height: 1.40,
+              letterSpacing: -0.40,
+            ),
           ),
         ),
         true => LoadingAnimationWidget.twistingDots(

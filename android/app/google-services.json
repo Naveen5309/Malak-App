@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "893594851505",
+    "project_id": "the-malak-app",
+    "storage_bucket": "the-malak-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:893594851505:android:7c766955ddc35c92012a90",
+        "android_client_info": {
+          "package_name": "com.malak.app"
+        }
+      },
+      "oauth_client": [], 
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZ2xPdz8_E3Ea6uPAtH-s2vwGU9-nSsUM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

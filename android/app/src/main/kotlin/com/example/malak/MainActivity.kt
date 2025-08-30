@@ -1,4 +1,4 @@
-package com.example.malak
+package com.malak.app
 
 import io.flutter.embedding.android.FlutterActivity
 
